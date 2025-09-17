@@ -1,1 +1,2 @@
 a = "my first MLOPS start"
+b = "my second MLOPS start"
